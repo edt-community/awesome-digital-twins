@@ -109,4 +109,5 @@ The various digital twins serve different purposes, including analysis, control,
 
 ## Other Awesome Lists
 
+- [Awesome AECO](https://github.com/awesome-aeco/Awesome-AECO) - Open-source tools for architecture, engineering, construction and operations, including building and infrastructure digital twins, BIM, IFC and IoT.
 - [Awesome Internet of things and sensor data](https://github.com/newTendermint/awesome-bigdata#internet-of-things-and-sensor-data)
