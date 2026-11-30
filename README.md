@@ -32,6 +32,7 @@ The various digital twins serve different purposes, including analysis, control,
 - [Digital Twin Consortium Software Repository](https://github.com/digitaltwinconsortium)
 - [Eclipse Ditto](https://www.eclipse.org/ditto/intro-digitaltwins.html) - Open source framework for building build digital twins of devices connected to the internet.
 - [Asset Administration Shell - Open source software](https://industrialdigitaltwin.org/en/technology)
+- [Pacha](https://github.com/ubica-ecuador/pacha) - Open-source Grafana stack for urban digital twin dashboards: live sensor and context feeds (including FIWARE NGSI-LD), 3D buildings and moving assets on kepler.gl maps, queried with DuckDB.
 
 ## Videos
 
