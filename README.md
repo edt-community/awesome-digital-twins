@@ -29,6 +29,7 @@ The various digital twins serve different purposes, including analysis, control,
 
 ## Software Solutions
 
+- [Deep Monkey Studio](https://github.com/fatasia/DeepMonkey-Studio) - Programmable industrial 3D scenes with equipment data bindings, simulation tools and replayable control scenarios.
 - [Digital Twin Consortium Software Repository](https://github.com/digitaltwinconsortium)
 - [Eclipse Ditto](https://www.eclipse.org/ditto/intro-digitaltwins.html) - Open source framework for building build digital twins of devices connected to the internet.
 - [Asset Administration Shell - Open source software](https://industrialdigitaltwin.org/en/technology)
