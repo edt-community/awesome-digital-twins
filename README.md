@@ -32,6 +32,7 @@ The various digital twins serve different purposes, including analysis, control,
 - [Digital Twin Consortium Software Repository](https://github.com/digitaltwinconsortium)
 - [Eclipse Ditto](https://www.eclipse.org/ditto/intro-digitaltwins.html) - Open source framework for building build digital twins of devices connected to the internet.
 - [Asset Administration Shell - Open source software](https://industrialdigitaltwin.org/en/technology)
+- [realtime-3d-twin](https://github.com/duduri97/realtime-3d-twin) - Open-source browser-native 2D/3D geospatial digital twin (OpenLayers + Three.js InstancedMesh) with bidirectional camera sync, GLSL white-massing shader, and subsurface utility visualization.
 
 ## Videos
 
