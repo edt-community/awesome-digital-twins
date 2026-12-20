@@ -29,6 +29,7 @@ The various digital twins serve different purposes, including analysis, control,
 
 ## Software Solutions
 
+- [CubeSat Thermal Digital Twin](https://github.com/AlvarLegaz/cubesat-thermal-degradation) - Open source thermal digital twin of a CubeSat calibrated with public flight telemetry to monitor surface degradation, with a browser simulator.
 - [Digital Twin Consortium Software Repository](https://github.com/digitaltwinconsortium)
 - [Eclipse Ditto](https://www.eclipse.org/ditto/intro-digitaltwins.html) - Open source framework for building build digital twins of devices connected to the internet.
 - [Asset Administration Shell - Open source software](https://industrialdigitaltwin.org/en/technology)
