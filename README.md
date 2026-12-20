@@ -73,6 +73,10 @@ The various digital twins serve different purposes, including analysis, control,
 
 ## Interesting Papers
 
+### 2026
+
+- Á.-G. Legaz-Aparicio: [A reduced-order physical digital twin of an HTST pasteurization pilot plant for industrial maintenance and control training: experimental identification and fault detection with automatic shutdown](https://doi.org/10.48550/arXiv.2612.07605). arXiv preprint arXiv:2612.07605. December 2026.
+
 ### 2024
 
 - S. Gil, B. Oakes, C. Gomes, M. Frasheri, P. G. Larsen: [Toward a systematic reporting framework for Digital Twins: a cooperative robotics case study](https://doi.org/10.1177/00375497241261406). In SIMULATION. August 2024.
