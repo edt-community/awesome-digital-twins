@@ -29,6 +29,7 @@ The various digital twins serve different purposes, including analysis, control,
 
 ## Software Solutions
 
+- [BotsTest AI Lab](https://ai.botstest.com/) - Interactive browser 3D physics and robotics simulator combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es with Three.js WebGL rendering across 74 robot models and 35 scenes.
 - [Digital Twin Consortium Software Repository](https://github.com/digitaltwinconsortium)
 - [Eclipse Ditto](https://www.eclipse.org/ditto/intro-digitaltwins.html) - Open source framework for building build digital twins of devices connected to the internet.
 - [Asset Administration Shell - Open source software](https://industrialdigitaltwin.org/en/technology)
